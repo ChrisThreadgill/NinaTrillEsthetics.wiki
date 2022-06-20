@@ -9,13 +9,8 @@
 # Appointments
 
 * As a logged-in user, you will be able to set an appointment.
-* As a logged-in authorized user, you will be able to edit your appointment.
-* As a logged-in authorized user, you will be able to delete your appointment.
+* As a logged-in authorized user, you will be able to edit your appointment date/time.
+* As a logged-in authorized user, you will be able to delete your appointment date/time.
 * As a logged-in authorized employee, you will be able to edit/delete mutual ownership user appointments.
 
 ***
-
-# Schedule
-
-* As a logged-in employee, you will be able to edit your schedule.
-
